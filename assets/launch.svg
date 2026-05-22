@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="360" height="80" role="img" aria-label="Launch Live Demo">
+  <defs>
+    <linearGradient id="btn-bg" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#0e6477"/>
+      <stop offset="1" stop-color="#0a4d5d"/>
+    </linearGradient>
+    <linearGradient id="btn-sheen" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="356" height="76" rx="38" fill="url(#btn-bg)"/>
+  <rect x="2" y="2" width="356" height="40" rx="38" fill="url(#btn-sheen)"/>
+  <text x="170" y="50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#fff">LAUNCH LIVE DEMO</text>
+  <g transform="translate(296 40)">
+    <circle r="18" fill="#e8a93c">
+      <animate attributeName="r" values="18;20;18" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M-4 -6 L 7 0 L -4 6 Z" fill="#0a3845"/>
+  </g>
+</svg>
