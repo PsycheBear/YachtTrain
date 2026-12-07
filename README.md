@@ -8,24 +8,14 @@
   </a>
 </p>
 
-<h1 align="center">YachtTrain</h1>
-<p align="center"><em>USCG-Certified Captains · Hands-On Training · South Florida</em></p>
+# YachtTrain
 
-A single-file HTML redesign demo for **YachtTrain.com**. All photos, icons, and animations are baked in — fully self-contained and fully responsive.
+Single-file HTML redesign demo for [YachtTrain.com](https://yachttrain.com) — USCG captains, hands-on yacht ownership training, South Florida.
 
-### Live demo
+**Live:** [psychebear.github.io/YachtTrain](https://psychebear.github.io/YachtTrain/)
 
-**https://psychebear.github.io/YachtTrain/**
+`index.html` is self-contained (photos inlined as base64). Open it in a browser or serve the folder statically. Layout works on phone and desktop; FAQ, contact form, and mobile menu are wired up. Motion backs off when the browser asks for reduced motion.
 
-### What's inside
+## Sections
 
-- Bright Sunset Coastal palette (deep teal, sunset coral, warm gold, sand cream)
-- Animated number counters, scroll reveals, hero parallax, floating particles
-- Mobile-first responsive design with sticky bottom CTA
-- Working FAQ accordion, contact form, mobile menu drawer
-- All photography embedded as base64 (works offline, single file)
-- Reduced-motion respect for accessibility
-
-### Page sections
-
-Hero → Trust stats → The Reality → Get Confident → How It Works → Mission → Your Captain → Training (Who + What) → Testimonials → Partnership → FAQ → Contact form → CTA → Footer
+Hero → trust numbers → “the reality” → confidence pitch → how it works → mission → captain → training → testimonials → partnership → FAQ → contact → footer
